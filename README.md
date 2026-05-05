@@ -76,9 +76,6 @@ This project is licensed under the MIT License.
 
 Raj Singh
 
-📧 your-email@example.com
-🔗 LinkedIn: (add link)
-💻 GitHub: (add link)
 ⭐ Show Your Support
 
 If you like this project, give it a ⭐ on GitHub!
